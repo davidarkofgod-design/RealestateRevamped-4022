@@ -5,6 +5,11 @@ import BillingSuccess from "@/pages/billing-success";
 import Chat from "@/pages/chat";
 import Dashboard from "@/pages/dashboard";
 import Home from "@/pages/home";
+import Mansions from "@/pages/mansions";
+import Penthouses from "@/pages/penthouses";
+import Apartments from "@/pages/apartments";
+import Amenities from "@/pages/amenities";
+import Contact from "@/pages/contact";
 import SignIn from "@/pages/sign-in";
 import SignUp from "@/pages/sign-up";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
@@ -14,6 +19,13 @@ export function App() {
     <BrowserRouter>
       <Routes>
         <Route path="/" element={<Home />} />
+        
+        {/* Galaxy Homes routes */}
+        <Route path="/mansions" element={<Mansions />} />
+        <Route path="/penthouses" element={<Penthouses />} />
+        <Route path="/apartments" element={<Apartments />} />
+        <Route path="/amenities" element={<Amenities />} />
+        <Route path="/contact" element={<Contact />} />
 
         {/* Authentication routes */}
         <Route path="/signin" element={<SignIn />} />

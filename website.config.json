@@ -1,14 +1,14 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "Galaxy Homes",
+    "tagline": "Luxury Living Among the Stars",
+    "description": "Discover your dream luxury property with Galaxy Homes. From stunning mansions to elegant penthouses and modern apartments, we offer premium real estate that's out of this world.",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
-      "address": ""
+      "email": "david@galaxyhomes.com",
+      "company": "Galaxy Homes",
+      "address": "123 Stellar Boulevard, Luxury District"
     },
     "legal": {
       "privacyPolicy": "/privacy",
